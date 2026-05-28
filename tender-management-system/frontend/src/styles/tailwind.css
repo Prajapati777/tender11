@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply transition-colors duration-200;
+}
+
+html, body {
+  @apply w-full h-full m-0 p-0 bg-white dark:bg-gray-900 text-gray-900 dark:text-white;
+}
+
+.gradient-bg {
+  @apply bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500;
+}
+
+.glass-effect {
+  @apply backdrop-blur-md bg-white/10 border border-white/20 rounded-xl;
+}
+
+.btn-primary {
+  @apply px-6 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg font-semibold transition-all;
+}
+
+.btn-secondary {
+  @apply px-6 py-2 bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-900 dark:text-white rounded-lg font-semibold transition-all;
+}
+
+.card-shadow {
+  @apply shadow-lg hover:shadow-xl transition-shadow;
+}
+
+.text-gradient {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent;
+}
